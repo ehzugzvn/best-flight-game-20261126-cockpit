@@ -1,0 +1,27 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b1118;
+  color: #dfe7ee;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #7fb6e4;
+  border: 1px solid #2a3442;
+  border-radius: 6px;
+}
+#help {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #9fb2c3;
+}
+#help b { color: #ffd98a; }
